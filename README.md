@@ -7,7 +7,7 @@
 Illustrated lecture notes and fully worked problem sets for university STEM courses.<br>
 数学、物理、电子、运筹学、编程与英语课程的可视化讲义与习题详解。
 
-**143 PDFs · 6,213 pages · 17 courses**
+**144 PDFs · 6,234 pages · 17 courses**
 
 [![Stars](https://img.shields.io/github/stars/xuanberns-design/visual-study-notes?style=flat&color=173A66)](https://github.com/xuanberns-design/visual-study-notes/stargazers)
 [![Browse online](https://img.shields.io/badge/browse-online-1F5FA8)](https://xuanberns-design.github.io/visual-study-notes/)
@@ -61,7 +61,7 @@ Illustrated lecture notes and fully worked problem sets for university STEM cour
 
 | Course 课程 | Lecture notes 专题讲义 | Problem sets 习题解析 | Pages 页数 |
 |---|:---:|:---:|---:|
-| [大学英语六级](05-%E8%8B%B1%E8%AF%AD/%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7/README.md) <sub>CET-6 English</sub> | 6 | — | 279 |
+| [大学英语六级](05-%E8%8B%B1%E8%AF%AD/%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7/README.md) <sub>CET-6 English</sub> | 7 | — | 300 |
 | [学术英语与论文阅读](05-%E8%8B%B1%E8%AF%AD/%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E4%B8%8E%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/README.md) <sub>Academic English</sub> | 1 | 2 | 53 |
 | [考研英语](05-%E8%8B%B1%E8%AF%AD/%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD/README.md) <sub>Graduate Entrance English</sub> | 1 | — | 9 |
 
